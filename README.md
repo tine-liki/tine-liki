@@ -1,16 +1,24 @@
-## Hello my name is Tine and i am a student in Nova gorica.
+# 👋 Hey, I'm Tine!
 
-<!--
-**tine-liki/tine-liki** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Computer Technician Student from Slovenia 🇸🇮
 
-Here are some ideas to get you started:
+##  About Me
+-  Studying Computer Technology in Nova Gorica
+-  Learning Java and Web Development
+-  Interested in programming and technology
+-  Gaming enthusiast
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+##  Technologies I'm Learning
+-  Java
+-  HTML & CSS
+-  Git & GitHub
+-  Computer Hardware
+
+##  My Goals
+- Build my own programming projects
+- Improve my coding skills
+- Explore open-source software
+
+##  Fun Fact
+I enjoy gaming and discovering how computers work!
+
